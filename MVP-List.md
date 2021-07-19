@@ -9,3 +9,6 @@
 
 ## Comments and ratings - (Due 07/23)
 * Users can comment on other users' posts and rate the post.
+
+##BONUS
+* Users can follow other users and categories to customize their feed.
