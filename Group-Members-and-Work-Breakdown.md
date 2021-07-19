@@ -1,8 +1,8 @@
 ## Roles
-Donnie - Team lead / flex
-Priyesh - Frontend Lead
-Yung - Backend Lead
-Wen - Flex
+* Donnie - Team lead / flex
+* Priyesh - Frontend Lead
+* Yung - Backend Lead
+* Wen - Flex
 
 ### 07/19
 * Donnie - User auth backend, begin posts backend
