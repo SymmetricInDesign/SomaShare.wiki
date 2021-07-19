@@ -1,1 +1,1 @@
-#
+[SomaShare](https://somashare.herokuapp.com/) is a web application which allows users to collect and share educational resources for the purposes of self-improvement or home schooling. Follows a post-comment-rating structure which will naturally filter the best external resources to the top of the page so that users can find the resources they are looking for easily.
