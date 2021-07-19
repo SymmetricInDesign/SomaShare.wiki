@@ -10,7 +10,7 @@
 ## Profile  - (0.5  days - Due 07/21)
 * Users have a profile with their posts
 
-## Post Search and Categories - (1 day - Due 07/22)
+## Post Search - (1 day - Due 07/22)
 * Users can search for posts by keyword and sort results by category, rating, and date submitted
 * Users can sort by rating and date submitted
 
