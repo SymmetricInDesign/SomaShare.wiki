@@ -1,13 +1,20 @@
-## Posts - (Due 07/20)
+## Deployment - (0.5 days - Due 07/19)
+* To be deployed with heroku
+
+## User Auth - (0.5 days - Due 07/20)
+
+## Posts, Index and sort - (1 day - Due 07/21)
 * Users can submit links to external resources with a title and description
+* Index - The front page - users can see a list of the most popular submitted links and sort by rating and date submitted
 
-## Post Index and sort - (Due 07/21)
-* The front page - users can see a list of the most popular submitted links and sort by rating and date submitted
+## Profile  - (0.5  days - Due 07/21)
+*Users have a profile with their posts
 
-## Post Search and Categories - (Due 07/22)
+
+## Post Search and Categories - (1 day - Due 07/22)
 * Users can search for posts by keyword and sort results by category, rating, and date submitted
 
-## Comments and ratings - (Due 07/23)
+## Comments and ratings - (1 day - Due 07/23)
 * Users can comment on other users' posts and rate the post.
 
 ## Bonus
